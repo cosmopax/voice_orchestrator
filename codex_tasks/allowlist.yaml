@@ -1,0 +1,14 @@
+commands:
+  - regex: '^ls(\s|$)'
+  - regex: '^pwd(\s|$)'
+  - regex: '^echo\s+["\']?[\w\s\-\._:\/]+["\']?$'
+  - regex: '^mkdir\s+(-p\s+)?[A-Za-z0-9_\-\/\.\~]+$'
+  - regex: '^code(\s|$)'
+  - regex: '^open\s+-a\s+[A-Za-z0-9 _\-]+'
+  - regex: '^xdg-open\s+https?://'
+  - regex: '^docker\s+(ps|images|version)(\s|$)'
+  - regex: '^docker-compose\s+(up|down|logs)(\s|$)'
+  - regex: '^git\s+(init|add|commit|push|status|branch|remote|config)(\s|$)'
+deny:
+  - regex: '(^|;|\s)(rm|chmod|chown|dd|mkfs|mount|umount|shutdown|reboot)(\s|$)'
+  - regex: '[;&|`$><()]'
