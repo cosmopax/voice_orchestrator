@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 import sounddevice as sd
 from dotenv import load_dotenv
-from faster_wsoundd import WhisperModel
+from faster_whisper import WhisperModel
 from codex_tasks.os_actions import open_app, run_shell, open_url, platform_name
 from codex_tasks.ios_shortcuts import trigger_shortcut
 from codex_tasks.tts import speak
